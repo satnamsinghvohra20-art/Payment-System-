@@ -1,5 +1,11 @@
 # ⚡ SplitPay 1999 — Advanced Fintech Treasury & UPI Split Terminal
 
+<!-- portfolio-summary:start -->
+## Project overview
+**About:** Payment and UPI workflow prototype for exploring transaction and treasury operations.
+**Deployment:** No public demo. Payment-provider credentials and a security review are required before any public or live use.
+<!-- portfolio-summary:end -->
+
 SplitPay 1999 is an automated UPI payment splitting & multi-bank treasury routing engine. It is engineered for merchants, fintech operators, and businesses that need to separate transactions into safe chunks (e.g. **₹1,999**, **₹4,999**, or custom amounts), balance inflows across multiple bank accounts to stay within daily limits, and clear 100% of the bill without payment friction.
 
 ---
